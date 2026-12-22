@@ -1,0 +1,36 @@
+{
+    "id": "./",
+    "name": "Cloudify — Cloudy with a Chance of Details",
+    "short_name": "Cloudify",
+    "description": "Identify cloud types with Gemini and build a personal field archive from your phone.",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+    "background_color": "#dff3ff",
+    "theme_color": "#11334f",
+    "orientation": "portrait-primary",
+    "lang": "en",
+    "categories": ["education", "weather", "utilities"],
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "assets/img/icon-192.png?v=3",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/img/icon-512.png?v=3",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/img/icon-maskable-512.png?v=3",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

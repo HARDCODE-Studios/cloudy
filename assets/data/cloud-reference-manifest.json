@@ -1,0 +1,34 @@
+{
+  "collection": "Cloudify curated IMGW cloud genera reference set",
+  "source": {
+    "title": "Artificial neural networks in automatic image classifications of cloud from ground-based observations using deep learning models",
+    "publisher": "Institute of Meteorology and Water Management – National Research Institute (IMGW-PIB)",
+    "url": "https://danepubliczne.imgw.pl/en/repository/Artificial-neural-networks-in-automatic-image-classifications-of-cloud-from-ground-based-observations-using-deep-learning-models",
+    "archive": "cloud_atlas_imgw_genera_samples.zip",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "notes": "Each image retains the cloud-genus label assigned in the IMGW dataset. Files were resized and converted to WebP for PWA delivery; no relabelling or synthetic imagery was used.",
+  "images": [
+    { "type": "Altocumulus", "file": "altocumulus-1.webp", "original": "081521055852_5803.jpg" },
+    { "type": "Altocumulus", "file": "altocumulus-2.webp", "original": "101121173734_15580.jpg" },
+    { "type": "Altostratus", "file": "altostratus-1.webp", "original": "101921124030_23736.jpg" },
+    { "type": "Altostratus", "file": "altostratus-2.webp", "original": "111122163245_283065.jpg" },
+    { "type": "Cirrocumulus", "file": "cirrocumulus-1.webp", "original": "071121210635_3622.jpg" },
+    { "type": "Cirrocumulus", "file": "cirrocumulus-2.webp", "original": "060922085847_199008.jpg" },
+    { "type": "Cirrostratus", "file": "cirrostratus-1.webp", "original": "110721093041_39531.jpg" },
+    { "type": "Cirrostratus", "file": "cirrostratus-2.webp", "original": "081422110323_242097.jpg" },
+    { "type": "Cirrus", "file": "cirrus-1.webp", "original": "051322184414_177837.jpg" },
+    { "type": "Cirrus", "file": "cirrus-2.webp", "original": "021522172339_115273.jpg" },
+    { "type": "Cumulonimbus", "file": "cumulonimbus-1.webp", "original": "012122202310_98815.jpg" },
+    { "type": "Cumulonimbus", "file": "cumulonimbus-2.webp", "original": "090422103903_252706.jpg" },
+    { "type": "Cumulus", "file": "cumulus-1.webp", "original": "051722145119_181268.jpg" },
+    { "type": "Cumulus", "file": "cumulus-2.webp", "original": "052022162856_183688.jpg" },
+    { "type": "Nimbostratus", "file": "nimbostratus-1.webp", "original": "012922160636_103596.jpg" },
+    { "type": "Nimbostratus", "file": "nimbostratus-2.webp", "original": "020323140922_309532.jpg" },
+    { "type": "Stratocumulus", "file": "stratocumulus-1.webp", "original": "102721180307_31332.jpg" },
+    { "type": "Stratocumulus", "file": "stratocumulus-2.webp", "original": "051422181406_178533.jpg" },
+    { "type": "Stratus", "file": "stratus-1.webp", "original": "011122075327_89500.jpg" },
+    { "type": "Stratus", "file": "stratus-2.webp", "original": "081522234446_242870.jpg" }
+  ]
+}

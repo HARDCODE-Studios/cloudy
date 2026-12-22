@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+graphify-out/
+storage/sessions/
+storage/rate_limits/
+uploads/*
+!uploads/.htaccess

@@ -1,0 +1,15 @@
+# Block dotfiles after URL-decode (/%2eenv). Do not rely on WAF string match.
+<IfModule mod_authz_core.c>
+    <FilesMatch "^\.">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "^\.">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>
+Options -Indexes
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8
+php_flag engine off

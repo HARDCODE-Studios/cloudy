@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11334f">
+    <title>Cloudify — Offline</title>
+    <style>
+        :root { color-scheme: light; font-family: system-ui, sans-serif; }
+        body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 24px; box-sizing: border-box; color: #11334f; background: linear-gradient(145deg, #dff3ff, #f8fcff); }
+        main { width: min(100%, 480px); padding: 32px; border: 1px solid rgba(17,51,79,.14); border-radius: 20px; background: rgba(255,255,255,.88); box-shadow: 0 20px 60px rgba(17,51,79,.12); }
+        p { line-height: 1.6; color: #47677f; }
+        button { padding: 12px 16px; border: 0; border-radius: 10px; color: white; background: #11334f; font: inherit; font-weight: 700; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>You’re offline</h1>
+        <p>Cloudify needs a connection to analyze a new photo with Gemini. Reconnect, then try again.</p>
+        <button type="button" onclick="location.reload()">Try again</button>
+    </main>
+</body>
+</html>

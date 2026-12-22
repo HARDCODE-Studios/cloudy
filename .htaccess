@@ -1,0 +1,64 @@
+# Block dotfiles after URL-decode (/%2eenv). Do not rely on WAF string match.
+<IfModule mod_authz_core.c>
+    <FilesMatch "^\.">
+        Require all denied
+    </FilesMatch>
+    <FilesMatch "(?i)\.(md|sql|log|bak|old|ini|sh|bat|ps1)$">
+        Require all denied
+    </FilesMatch>
+    <Files "install.php">
+        Require all denied
+    </Files>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "^\.">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+    <FilesMatch "(?i)\.(md|sql|log|bak|old|ini|sh|bat|ps1)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+    <Files "install.php">
+        Order allow,deny
+        Deny from all
+    </Files>
+</IfModule>
+Options -Indexes
+
+# Allow larger sky photos (must be >= MAX_UPLOAD_MB in .env). Ignored on PHP-FPM/nginx unless the host applies these.
+<IfModule mod_php.c>
+    php_value upload_max_filesize 32M
+    php_value post_max_size 40M
+</IfModule>
+
+<IfModule mod_php8.c>
+    php_value upload_max_filesize 32M
+    php_value post_max_size 40M
+</IfModule>
+
+<IfModule mod_php7.c>
+    php_value upload_max_filesize 32M
+    php_value post_max_size 40M
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+    RewriteCond %{HTTP_HOST} ^hardcode-studios\.com$ [NC]
+    RewriteRule ^ https://www.hardcode-studios.com%{REQUEST_URI} [R=302,L]
+
+    RewriteRule ^(app|storage|database|graphify-out)(/|$) - [F,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Permissions-Policy "camera=(self), microphone=(), geolocation=()"
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" env=HTTPS
+</IfModule>

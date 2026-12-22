@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Cloudify maskable icon</title>
+  <description id="description">A cloud outline crossed by an atmospheric data line with a gold observation spark.</description>
+  <rect width="512" height="512" fill="#082f5b"/>
+  <g transform="translate(46 46) scale(.82)">
+    <path d="M-18 344 C62 344 87 304 151 304 C218 304 229 354 289 354 C351 354 368 294 429 294 C469 294 499 329 530 329" fill="none" stroke="#58b5ff" stroke-width="18" stroke-linecap="round"/>
+    <path d="M126 376 C87 376 58 347 58 310 C58 275 83 248 116 244 C129 196 171 163 221 163 C232 163 243 165 253 168 C278 125 324 98 377 103 C443 109 493 166 487 232 C487 236 486 240 485 244 C518 253 542 283 542 319 C542 360 509 393 468 393 H126 C88 393 58 363 58 325" transform="translate(-30 -5) scale(.98)" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="349" cy="317" r="57" fill="none" stroke="#ffffff" stroke-width="8" stroke-dasharray="11 15"/>
+    <circle cx="349" cy="317" r="27" fill="#082f5b" stroke="#58b5ff" stroke-width="14"/>
+    <circle cx="349" cy="317" r="10" fill="#ffffff"/>
+    <path d="M112 96 C116 121 124 129 150 133 C124 137 116 145 112 170 C108 145 100 137 74 133 C100 129 108 121 112 96 Z" fill="#ffc857"/>
+  </g>
+</svg>
