@@ -4,6 +4,23 @@
 
 Cloudify turns a phone camera into a practical cloud-identification tool. It analyzes sky photos, returns structured observations, and lets signed-in users keep a personal Cloud Bank of sightings and annotated images.
 
+[Try Cloudify](https://cloudy-with-a-chance-of-details.hardcode-studios.com/)
+
+## Screenshots
+
+<table>
+  <tr>
+    <td><strong>Desktop scanner</strong></td>
+    <td><strong>Mobile PWA</strong></td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="docs/screenshots/cloudify-desktop.png" alt="Cloudify desktop scanner with cloud photo upload." width="680"></td>
+    <td valign="top"><img src="docs/screenshots/cloudify-mobile.png" alt="Cloudify on a mobile-sized screen with cloud genus reference cards and camera access." width="240"></td>
+  </tr>
+</table>
+
+Actual public interface, captured without signing in or submitting a photo. Cloud reference photography is attributed below.
+
 ## Product highlights
 
 - Gemini image understanding with validated structured JSON output
@@ -19,10 +36,10 @@ The intentionally lightweight stack uses PHP 8, MySQL, JavaScript/jQuery, CSS, a
 
 ## Local setup
 
-1. Serve the project through Apache or another PHP web server.
-2. Copy `.env.example` to `.env` and set the database details plus `GEMINI_API_KEY`.
+1. Serve the project through Apache or another PHP web server with PHP 8 and PDO MySQL enabled.
+2. Copy `.env.example` to `.env` and set the local database details, `APP_URL` and `GEMINI_API_KEY`.
 3. Create the database and import `database/schema.sql`.
-4. Create `storage/install.lock` with:
+4. Copy `storage/install.lock.example` to `storage/install.lock` and adjust the local application URL. Example:
 
 ```json
 {
@@ -52,7 +69,11 @@ Those identity values are deliberately not committed as placeholders because a T
 
 ## Security note
 
-Keep database credentials and API keys in `.env` or server environment variables.
+Keep database credentials and API keys in `.env` or server environment variables. See [SECURITY.md](SECURITY.md) for responsible vulnerability reporting.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks, contribution guidelines, and links to issue templates.
 
 ## License
 
